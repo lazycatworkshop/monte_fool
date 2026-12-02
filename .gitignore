@@ -1,0 +1,113 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Specific executables for this project
+apps/monte_dentist/monte_dentist
+apps/check_dice/check_dice
+apps/rng_info/rng_info
+apps/russian_roulette/russian_roulette
+test_generators
+debug_test
+
+# Libraries
+*.a
+*.so
+*.dylib
+*.lib
+*.dll
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Core dumps
+core
+core.*
+
+# Temporary files
+*~
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Editor backup files
+*.bak
+*.orig
+*#
+
+# IDE and editor specific files
+.vscode/
+.idea/
+*.sublime-*
+.atom/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Build directories (if any)
+build/
+bin/
+obj/
+dist/
+
+# Log files
+*.log
+
+# Dependency files
+*.d
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+
+# Static analysis output
+cppcheck-report.xml
+
+# Valgrind output
+valgrind-*.log
+*.memcheck
+
+# Tags files
+tags
+TAGS
+
+# Local configuration files
+.env
+config.local
+
+# Test output files
+test-results/
+*.test
+
+# Documentation build output
+docs/_build/
+html/
+latex/
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Profiling data
+gmon.out
+prof.out
